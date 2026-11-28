@@ -1,0 +1,746 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Muhammad Fahrul Rozi — Web Developer &amp; Photographer</title>
+<meta name="description" content="Portfolio of Muhammad Fahrul Rozi, a web developer and freelance photographer from Palembang. Web projects with live demos, photography work, experience, and certificates.">
+<meta property="og:title" content="Muhammad Fahrul Rozi — Web Developer &amp; Photographer">
+<meta property="og:description" content="Web developer &amp; fotografer · Teknik Informatika Universitas Bina Darma. Lihat proyek, demo live, dan karya foto.">
+<meta property="og:image" content="img/foto/ampera.jpg">
+<meta name="theme-color" content="#ffffff">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
+<style>
+:root{
+  --bg:#ffffff;--soft:#f6f7f9;--ink:#0f172a;--text:#334155;--muted:#64748b;--line:#e2e8f0;
+  --accent:#1d4ed8;--radius:12px;--max:1120px;--gut:clamp(20px,5vw,40px)}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth;scroll-padding-top:80px}
+body{background:var(--bg);color:var(--text);font:400 16px/1.65 "IBM Plex Sans",system-ui,sans-serif;-webkit-font-smoothing:antialiased;overflow-x:clip}
+a{color:inherit;text-decoration:none}
+img{display:block;max-width:100%}
+ul{list-style:none}
+h1,h2,h3{color:var(--ink);line-height:1.15;letter-spacing:-.02em}
+:focus-visible{outline:2px solid var(--accent);outline-offset:3px;border-radius:4px}
+.skip{position:fixed;left:16px;top:-60px;z-index:100;background:var(--ink);color:#fff;padding:8px 14px;border-radius:8px}
+.skip:focus{top:12px}
+.wrap{max-width:var(--max);margin:0 auto;padding:0 var(--gut)}
+
+/* header */
+.top{position:sticky;top:0;z-index:50;background:rgba(255,255,255,.9);backdrop-filter:saturate(1.4) blur(10px);border-bottom:1px solid transparent;transition:border-color .2s}
+.top.scrolled{border-bottom-color:var(--line)}
+.top .wrap{display:flex;align-items:center;justify-content:space-between;height:64px}
+.brand{font-weight:600;color:var(--ink)}
+.menu{display:flex;align-items:center;gap:4px}
+.menu a{padding:8px 12px;border-radius:8px;font-size:.94rem;color:var(--text);transition:color .2s,background .2s}
+.menu a:hover{color:var(--ink);background:var(--soft)}
+.menu a.btn{margin-left:8px;color:#fff}
+.menu a.btn:hover{color:#fff;background:#1e293b}
+.menu{margin-left:auto}
+.lang{display:inline-flex;gap:2px;margin-left:12px;padding:3px;border:1px solid var(--line);border-radius:10px;background:#fff;cursor:pointer;font:inherit;font-size:.8rem;font-weight:600}
+.lang span{padding:5px 8px;border-radius:7px;color:var(--muted);transition:background .2s,color .2s}
+html[lang=en] .lang .en,html[lang=id] .lang .id{background:var(--ink);color:#fff}
+.burger{display:none;width:44px;height:44px;border:1px solid var(--line);border-radius:10px;background:#fff;cursor:pointer;align-items:center;justify-content:center}
+.burger span,.burger span::before,.burger span::after{display:block;width:18px;height:1.5px;background:var(--ink);position:relative}
+.burger span::before,.burger span::after{content:"";position:absolute;left:0}
+.burger span::before{top:-6px}.burger span::after{top:6px}
+
+/* tombol */
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:8px;min-height:44px;padding:0 18px;border-radius:10px;border:1px solid var(--line);background:#fff;color:var(--ink);font-weight:500;font-size:.95rem;cursor:pointer;transition:background .2s,border-color .2s,transform .15s,box-shadow .2s}
+.btn:hover{border-color:#cbd5e1;transform:translateY(-1px);box-shadow:0 4px 12px -6px rgba(15,23,42,.18)}
+.btn:active{transform:none}
+.btn.primary{background:var(--ink);border-color:var(--ink);color:#fff}
+.btn.primary:hover{background:#1e293b}
+.btn svg{width:16px;height:16px;fill:none;stroke:currentColor;stroke-width:1.8}
+
+/* section */
+section{padding:96px 0}
+.alt{background:var(--soft);border-top:1px solid var(--line);border-bottom:1px solid var(--line)}
+.head{max-width:640px;margin-bottom:48px}
+.eyebrow{font-size:.85rem;font-weight:600;color:var(--accent);margin-bottom:10px}
+h2{font-size:clamp(1.8rem,3.2vw,2.4rem);font-weight:600}
+.head p{margin-top:12px;color:var(--muted)}
+
+/* hero */
+.hero{padding:72px 0 88px}
+.hero .wrap{display:grid;grid-template-columns:minmax(0,1.35fr) minmax(0,1fr);gap:clamp(32px,6vw,80px);align-items:center}
+.status{display:inline-flex;align-items:center;gap:8px;padding:6px 12px;border:1px solid var(--line);border-radius:99px;font-size:.85rem;color:var(--text)}
+.status i{width:8px;height:8px;flex:none;border-radius:50%;background:#16a34a;box-shadow:0 0 0 3px #dcfce7}
+h1{font-size:clamp(2.3rem,5vw,3.7rem);font-weight:600;margin:22px 0 18px;letter-spacing:-.03em}
+h1 span{display:block;color:var(--muted);font-weight:500;font-size:.48em;letter-spacing:-.01em;margin-top:12px}
+.lead{font-size:1.1rem;max-width:56ch}
+.cta{display:flex;flex-wrap:wrap;gap:12px;margin-top:30px}
+.facts{display:grid;grid-template-columns:repeat(3,auto);justify-content:start;gap:12px 44px;margin-top:40px;padding-top:28px;border-top:1px solid var(--line)}
+.facts b{display:block;font-size:1.7rem;font-weight:600;color:var(--ink);line-height:1.1;font-variant-numeric:tabular-nums}
+.facts span{font-size:.88rem;color:var(--muted)}
+.portrait{position:relative;justify-self:end;width:100%;max-width:400px}
+.portrait img{width:100%;height:auto;aspect-ratio:4/5;object-fit:cover;object-position:center;border-radius:20px;background:var(--soft)}
+.portrait figcaption{position:absolute;left:16px;bottom:16px;display:flex;align-items:center;gap:8px;padding:8px 12px;border-radius:10px;background:rgba(255,255,255,.95);font-size:.85rem;color:var(--ink);box-shadow:0 6px 20px -8px rgba(15,23,42,.3)}
+.portrait figcaption svg{width:16px;height:16px;fill:none;stroke:var(--accent);stroke-width:1.8}
+.tools{display:flex;flex-wrap:wrap;align-items:center;gap:10px 18px;margin-top:28px}
+.tools small{font-size:.85rem;color:var(--muted);margin-right:4px}
+.tools img{width:24px;height:24px;filter:grayscale(.7) opacity(.75);transition:filter .2s,transform .2s}
+.tools img:hover{filter:none;transform:translateY(-2px)}
+
+/* proyek */
+.projects{display:grid;grid-template-columns:minmax(0,1fr);gap:28px}
+.project{display:grid;grid-template-columns:minmax(0,1.2fr) minmax(0,1fr);gap:clamp(24px,4vw,56px);align-items:center;padding:28px;border:1px solid var(--line);border-radius:18px;background:#fff;transition:box-shadow .25s,border-color .25s}
+.project:hover{border-color:#cbd5e1;box-shadow:0 18px 40px -24px rgba(15,23,42,.25)}
+.project:nth-child(even) .media{order:2}
+.media{position:relative;padding:0 6% 6% 0}
+.shot{display:block;border:1px solid var(--line);border-radius:var(--radius);overflow:hidden;background:var(--soft)}
+.shot .bar{display:flex;align-items:center;gap:10px;height:34px;padding:0 12px;border-bottom:1px solid var(--line);background:#fff;font-size:.78rem;color:var(--muted)}
+.shot .bar::before{content:"";width:34px;height:8px;flex:none;background:radial-gradient(circle,#e2e8f0 3.5px,transparent 4px) 0 0/13px 8px repeat-x}
+.shot .bar span{flex:1;overflow:hidden;white-space:nowrap;text-overflow:ellipsis;text-align:center;padding:3px 10px;margin-right:44px;border-radius:6px;background:var(--soft)}
+.shot .img{overflow:hidden;aspect-ratio:16/10}
+.shot img{width:100%;height:100%;object-fit:cover;object-position:top;transition:transform .5s ease}
+.project:hover .shot img{transform:scale(1.02)}
+/* versi HP: menempel di pojok kanan bawah screenshot desktop */
+.phone{position:absolute;right:0;bottom:0;width:23%;padding:5px;border-radius:22px;background:#0f172a;box-shadow:0 20px 40px -18px rgba(15,23,42,.55),0 0 0 1px rgba(15,23,42,.08);transition:transform .35s ease}
+/* strip status bar warna app di atas screenshot, island duduk di situ, bukan nutup UI */
+.phone img{display:block;width:100%;aspect-ratio:9/19.5;box-sizing:border-box;padding-top:14%;object-fit:cover;object-position:top;border-radius:17px;background:var(--sb,#fff);box-shadow:inset 0 0 0 1px rgba(15,23,42,.06)}
+.phone::before{content:"";position:absolute;top:calc(5px + 2.6%);left:50%;width:28%;height:3.6%;max-height:9px;transform:translateX(-50%);border-radius:9px;background:#0f172a;z-index:1}
+.project:hover .phone{transform:translateY(-4px)}
+.meta{display:flex;flex-wrap:wrap;align-items:center;gap:8px;font-size:.84rem;color:var(--muted)}
+.tag{display:inline-flex;align-items:center;gap:6px;padding:3px 10px;border-radius:99px;font-size:.78rem;font-weight:500}
+.tag.live{background:#f0fdf4;color:#15803d}
+.tag.live::before{content:"";width:6px;height:6px;border-radius:50%;background:#16a34a}
+.tag.src{background:var(--soft);color:var(--text)}
+.project h3{font-size:1.5rem;font-weight:600;margin:12px 0 6px}
+.project ul{margin-top:16px;display:grid;gap:8px}
+.project li{position:relative;padding-left:20px;font-size:.94rem}
+.project li::before{content:"";position:absolute;left:2px;top:.72em;width:8px;height:1.5px;background:var(--accent)}
+.stack{display:flex;flex-wrap:wrap;gap:6px;margin-top:18px}
+.stack span{padding:4px 10px;border:1px solid var(--line);border-radius:7px;font-size:.8rem;color:var(--text);background:#fff}
+.links{display:flex;flex-wrap:wrap;gap:10px;margin-top:22px}
+
+/* pengalaman */
+.timeline{border-top:1px solid var(--line)}
+.row{display:grid;grid-template-columns:200px minmax(0,1fr);gap:24px;padding:28px 0;border-bottom:1px solid var(--line)}
+.row time{font-size:.9rem;color:var(--muted);padding-top:3px}
+.row h3{font-size:1.15rem;font-weight:600}
+.row .org{color:var(--accent);font-weight:500;margin-top:2px}
+.row p{margin-top:10px;max-width:68ch}
+
+/* keahlian */
+.skills{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:20px}
+.skill{padding:24px;border:1px solid var(--line);border-radius:16px;background:#fff}
+.skill h3{font-size:1rem;font-weight:600;margin-bottom:14px}
+.skill li{display:flex;justify-content:space-between;gap:12px;padding:9px 0;border-top:1px solid var(--line);font-size:.92rem}
+.skill li:first-child{border-top:0}
+.skill em{font-style:normal;color:var(--muted);font-size:.82rem;white-space:nowrap}
+.skill .note{margin-top:12px;font-size:.82rem;color:var(--muted)}
+
+/* sertifikat */
+.certs{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:20px}
+.cert{display:flex;flex-direction:column;border:1px solid var(--line);border-radius:14px;overflow:hidden;background:#fff;transition:transform .2s,box-shadow .2s,border-color .2s}
+.cert:hover{transform:translateY(-2px);border-color:#cbd5e1;box-shadow:0 14px 30px -20px rgba(15,23,42,.3)}
+.cert .thumb{aspect-ratio:4/3;overflow:hidden;background:var(--soft);border-bottom:1px solid var(--line)}
+.cert .thumb img{width:100%;height:100%;object-fit:cover;transition:transform .4s}
+.cert:hover .thumb img{transform:scale(1.03)}
+.cert .txt{padding:14px 16px 16px}
+.cert b{display:block;color:var(--ink);font-weight:600;font-size:.95rem;line-height:1.35}
+.cert span{display:block;margin-top:4px;font-size:.82rem;color:var(--muted)}
+.cert em{display:block;margin-top:6px;font-style:normal;font-size:.8rem;color:var(--accent);font-weight:500}
+
+/* fotografi */
+.clients{display:flex;flex-wrap:wrap;gap:8px;margin-bottom:28px}
+.clients span{padding:6px 12px;border:1px solid var(--line);border-radius:99px;font-size:.85rem;background:#fff}
+.gallery{columns:3 260px;column-gap:16px}
+.photo{position:relative;display:block;margin:0 0 16px;break-inside:avoid;border-radius:14px;overflow:hidden;background:var(--soft)}
+.photo img{width:100%;height:auto;transition:transform .5s ease}
+.photo:hover img{transform:scale(1.03)}
+.photo figcaption{position:absolute;left:10px;bottom:10px;padding:5px 10px;border-radius:8px;background:rgba(255,255,255,.94);font-size:.78rem;font-weight:500;color:var(--ink)}
+.more{margin-top:24px}
+
+/* kontak */
+.contact{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:40px;align-items:center;padding:clamp(28px,5vw,56px);border-radius:20px;background:var(--ink);color:#cbd5e1}
+.contact h2{color:#fff}
+.contact p{margin-top:12px}
+.contact .eyebrow{color:#93b4ff}
+.channels{display:grid;gap:10px}
+.channels a{display:flex;align-items:center;gap:14px;min-height:56px;padding:8px 18px;border:1px solid #334155;border-radius:12px;color:#fff;transition:background .2s,border-color .2s;overflow-wrap:anywhere}
+.channels a:hover{background:#1e293b;border-color:#475569}
+.channels svg{width:20px;height:20px;flex:none;fill:none;stroke:#93b4ff;stroke-width:1.7}
+.channels small{display:block;font-size:.78rem;color:#94a3b8}
+.foot{padding:28px 0;color:var(--muted);font-size:.88rem}
+.foot .wrap{display:flex;flex-wrap:wrap;justify-content:space-between;gap:10px}
+.foot a:hover{color:var(--ink)}
+
+/* muncul pelan saat discroll */
+.js .reveal{opacity:0;transform:translateY(24px);transition:opacity .7s cubic-bezier(.2,.7,.2,1),transform .7s cubic-bezier(.2,.7,.2,1);transition-delay:var(--d,0s)}
+.js .reveal.in{opacity:1;transform:none}
+
+@media (max-width:960px){
+  .skills,.certs{grid-template-columns:repeat(2,minmax(0,1fr))}
+  .project{grid-template-columns:minmax(0,1fr)}
+  .project:nth-child(even) .media{order:0}
+}
+@media (max-width:820px){
+  .burger{display:inline-flex}
+  .lang{order:1;margin:0 10px 0 auto}
+  .burger{order:2}
+  .menu{position:absolute;top:64px;left:0;right:0;display:none;flex-direction:column;align-items:stretch;gap:2px;padding:10px var(--gut) 18px;background:#fff;border-bottom:1px solid var(--line)}
+  .menu.open{display:flex}
+  .menu a{padding:12px}
+  .menu a.btn{margin:8px 0 0}
+  .hero{padding:40px 0 64px}
+  .hero .wrap{grid-template-columns:1fr}
+  .portrait{justify-self:stretch;max-width:none}
+  .portrait img{aspect-ratio:16/10}
+  h1{margin-top:18px}
+  .row{grid-template-columns:1fr;gap:6px}
+  .contact{grid-template-columns:1fr}
+  section{padding:72px 0}
+}
+@media (max-width:520px){
+  .skills,.certs{grid-template-columns:1fr}
+  .project{padding:16px}
+  .phone{width:26%;padding:4px;border-radius:16px}
+  .phone img{border-radius:12px}
+  .phone::before{top:calc(4px + 2.6%)}
+  .facts{grid-template-columns:repeat(3,1fr);gap:12px}
+  .facts b{font-size:1.4rem}
+  .cta .btn,.links .btn{flex:1}
+}
+@media (prefers-reduced-motion:reduce){
+  html{scroll-behavior:auto}
+  *{transition:none!important}
+  .js .reveal{opacity:1;transform:none}
+}
+</style>
+<body>
+<script>document.documentElement.classList.add('js')</script>
+<a class="skip" href="#proyek">Lewati ke proyek</a>
+
+<svg width="0" height="0" style="position:absolute" aria-hidden="true">
+  <symbol id="i-mail" viewBox="0 0 24 24"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="m3.5 6.5 8.5 6.5 8.5-6.5"/></symbol>
+  <symbol id="i-gh" viewBox="0 0 24 24"><path d="M9 19c-4.3 1.4-4.3-2.5-6-3m12 5v-3.5c0-1 .1-1.4-.5-2 2.8-.3 5.5-1.4 5.5-6a4.6 4.6 0 0 0-1.3-3.2 4.2 4.2 0 0 0-.1-3.2s-1.1-.3-3.5 1.3a12.3 12.3 0 0 0-6.2 0C6.5 2.8 5.4 3.1 5.4 3.1a4.2 4.2 0 0 0-.1 3.2A4.6 4.6 0 0 0 4 9.5c0 4.6 2.7 5.7 5.5 6-.6.6-.6 1.2-.5 2V21"/></symbol>
+  <symbol id="i-pin" viewBox="0 0 24 24"><path d="M12 21s-7-6.2-7-11.5a7 7 0 0 1 14 0C19 14.8 12 21 12 21z"/><circle cx="12" cy="9.5" r="2.5"/></symbol>
+  <symbol id="i-arrow" viewBox="0 0 24 24"><path d="M7 17 17 7M9 7h8v8"/></symbol>
+  <symbol id="i-code" viewBox="0 0 24 24"><path d="m8 8-4 4 4 4M16 8l4 4-4 4M14 5l-4 14"/></symbol>
+  <symbol id="i-cam" viewBox="0 0 24 24"><path d="M4 8h3l2-3h6l2 3h3a1 1 0 0 1 1 1v9a1 1 0 0 1-1 1H4a1 1 0 0 1-1-1V9a1 1 0 0 1 1-1z"/><circle cx="12" cy="13" r="3.5"/></symbol>
+  <symbol id="i-ig" viewBox="0 0 24 24"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.5" cy="6.5" r=".6"/></symbol>
+  <symbol id="i-wa" viewBox="0 0 24 24"><path d="M4 20l1.3-4A8 8 0 1 1 8 18.7z"/><path d="M9 9.5c0 3 2.5 5.5 5.5 5.5l1-1.5-2-1-1 .8a4 4 0 0 1-1.8-1.8l.8-1-1-2z"/></symbol>
+</svg>
+
+<header class="top" id="top">
+  <div class="wrap">
+    <a class="brand" href="#tentang">Muhammad Fahrul Rozi</a>
+    <button class="burger" id="burger" aria-label="Open menu" aria-expanded="false" aria-controls="menu"><span></span></button>
+    <nav class="menu" id="menu" aria-label="Main navigation">
+      <a href="#proyek">Projects</a>
+      <a href="#fotografi">Photography</a>
+      <a href="#pengalaman">Experience</a>
+      <a href="#keahlian">Skills</a>
+      <a href="#sertifikat">Certificates</a>
+      <a class="btn primary" href="#kontak">Contact me</a>
+    </nav>
+    <button class="lang" id="lang" type="button" aria-label="Switch language / Ganti bahasa"><span class="en">EN</span><span class="id">ID</span></button>
+  </div>
+</header>
+
+<main>
+<section class="hero" id="tentang">
+  <div class="wrap">
+    <div>
+      <span class="status reveal" style="--d:0s"><i></i>Open to IT roles, internships, and photography projects</span>
+      <h1 class="reveal" style="--d:.08s">Muhammad Fahrul Rozi<span>Web Developer &amp; Photographer</span></h1>
+      <p class="lead reveal" style="--d:.16s">Informatics Engineering graduate (S.Kom) from Universitas Bina Darma, based in Palembang. I build web apps from the database to the interface, and I shoot events, concerts, and portraits as a freelance photographer, videographer, and certified drone pilot.</p>
+      <div class="cta reveal" style="--d:.24s">
+        <a class="btn primary" href="#proyek">View projects</a>
+        <a class="btn" href="#fotografi"><svg><use href="#i-cam"/></svg>See photos</a>
+      </div>
+      <div class="facts reveal" style="--d:.32s">
+        <div><b>7</b><span>web projects</span></div>
+        <div><b>9</b><span>certificates</span></div>
+        <div><b>2023</b><span>shooting since</span></div>
+      </div>
+      <div class="tools reveal" style="--d:.4s" aria-label="Tools I use">
+        <small>Tools:</small>
+        <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@v2.16.0/icons/react/react-original.svg" alt="React" title="React">
+        <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@v2.16.0/icons/nextjs/nextjs-original.svg" alt="Next.js" title="Next.js">
+        <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@v2.16.0/icons/nodejs/nodejs-original.svg" alt="Node.js" title="Node.js">
+        <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@v2.16.0/icons/laravel/laravel-original.svg" alt="Laravel" title="Laravel">
+        <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@v2.16.0/icons/tailwindcss/tailwindcss-original.svg" alt="Tailwind CSS" title="Tailwind CSS">
+        <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@v2.16.0/icons/postgresql/postgresql-original.svg" alt="PostgreSQL" title="PostgreSQL">
+        <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@v2.16.0/icons/mysql/mysql-original.svg" alt="MySQL" title="MySQL">
+        <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@v2.16.0/icons/git/git-original.svg" alt="Git" title="Git">
+        <img src="img/word.svg" alt="Microsoft Word" title="Microsoft Word">
+        <img src="img/excel.svg" alt="Microsoft Excel" title="Microsoft Excel">
+        <img src="img/powerpoint.svg" alt="Microsoft PowerPoint" title="Microsoft PowerPoint">
+      </div>
+    </div>
+    <figure class="portrait reveal" style="--d:.12s">
+      <img src="img/foto/ampera.jpg" alt="Ampera Bridge, Palembang, photographed by jik.moment" width="400" height="500">
+      <figcaption><svg><use href="#i-cam"/></svg>Ampera Bridge · @jik.moment</figcaption>
+    </figure>
+  </div>
+</section>
+
+<section class="alt" id="proyek">
+  <div class="wrap">
+    <div class="head reveal">
+      <div class="eyebrow">Projects</div>
+      <h2>Things I've built</h2>
+      <p>Web apps for healthcare, retail, warehouses, personal finance, and government, six of them with a live demo you can try right now.</p>
+    </div>
+    <div class="projects">
+
+      <article class="project reveal" id="p-crypto">
+        <div class="media">
+        <a class="shot" href="https://crypto-risk-assessment.vercel.app/" data-wake="https://crypto-risk-assessment.onrender.com/health" target="_blank" rel="noopener" aria-label="Open demo: Crypto Risk">
+          <div class="bar"><span>crypto-risk-assessment.vercel.app</span></div>
+          <div class="img"><img src="img/crypto-desktop.jpg" alt="Dashboard Crypto Risk" loading="lazy" width="1600" height="1000"></div>
+        </a>
+        <div class="phone" aria-hidden="true" style="--sb:#ffffff"><img src="img/crypto-hp.jpg" alt="" loading="lazy"></div>
+        </div>
+        <div>
+          <div class="meta"><span class="tag live">Live demo</span>Web3 · Finance</div>
+          <h3>Crypto Risk</h3>
+          <p>Risk assessment system for cryptocurrency wallet portfolios using Rule-Based Classification.</p>
+          <ul>
+            <li>Low, Medium, and High risk classification based on asset composition</li>
+            <li>Connects Phantom (Solana) and MetaMask (Ethereum) wallets, plus BTC addresses</li>
+            <li>Real-time data from CoinGecko, Helius, Infura, and Blockstream</li>
+          </ul>
+          <div class="stack"><span>React 19</span><span>Express 5</span><span>PostgreSQL</span><span>Web3</span></div>
+          <div class="links">
+            <a class="btn primary" href="https://crypto-risk-assessment.vercel.app/" data-wake="https://crypto-risk-assessment.onrender.com/health" target="_blank" rel="noopener">Live demo<svg><use href="#i-arrow"/></svg></a>
+            <a class="btn" href="https://github.com/muhammadfahrulrozi842-create/crypto-risk-assessment" target="_blank" rel="noopener"><svg><use href="#i-code"/></svg>Source code</a>
+          </div>
+        </div>
+      </article>
+
+      <article class="project reveal" id="p-antresehat">
+        <div class="media">
+        <a class="shot" href="https://antresehat.vercel.app/" target="_blank" rel="noopener" aria-label="Open demo: AntreSehat">
+          <div class="bar"><span>antresehat.vercel.app</span></div>
+          <div class="img"><img src="img/antresehat-laporan.jpg" alt="AntreSehat visit report" loading="lazy" width="1600" height="1000"></div>
+        </a>
+        <div class="phone" aria-hidden="true" style="--sb:#f0f1f3"><img src="img/antresehat-hp.jpg" alt="" loading="lazy"></div>
+        </div>
+        <div>
+          <div class="meta"><span class="tag live">Live demo</span>Healthcare · Realtime</div>
+          <h3>AntreSehat</h3>
+          <p>Clinic booking and queueing, updated in real time for patients, receptionists, doctors, and admins.</p>
+          <ul>
+            <li>Patients book from their phone, get a QR ticket, and track their place in line</li>
+            <li>Receptionists call the next number in one click, and the TV display announces it</li>
+            <li>Wait-time and no-show reports, Excel export, access secured with Row Level Security</li>
+          </ul>
+          <div class="stack"><span>Next.js 15</span><span>TypeScript</span><span>Supabase</span><span>PostgreSQL</span><span>Tailwind</span></div>
+          <div class="links">
+            <a class="btn primary" href="https://antresehat.vercel.app/" target="_blank" rel="noopener">Live demo<svg><use href="#i-arrow"/></svg></a>
+            <a class="btn" href="https://github.com/muhammadfahrulrozi842-create/antresehat" target="_blank" rel="noopener"><svg><use href="#i-code"/></svg>Source code</a>
+          </div>
+        </div>
+      </article>
+
+      <article class="project reveal" id="p-kasirku">
+        <div class="media">
+        <a class="shot" href="go.html?app=kasirku" target="_blank" rel="noopener" aria-label="Open demo: KasirKu">
+          <div class="bar"><span>kasirku · point of sale</span></div>
+          <div class="img"><img src="img/kasirku-desktop.jpg" alt="KasirKu checkout screen" loading="lazy"></div>
+        </a>
+        <div class="phone" aria-hidden="true" style="--sb:#fcfcfc"><img src="img/kasirku-hp.jpg" alt="" loading="lazy"></div>
+        </div>
+        <div>
+          <div class="meta"><span class="tag live">Live demo</span>Point of Sale</div>
+          <h3>KasirKu</h3>
+          <p>Point-of-sale app for cafes, restaurants, and minimarkets, with a kitchen display and cash shifts.</p>
+          <ul>
+            <li>Cash, QRIS, and Virtual Account payments, marked paid only through verified webhooks</li>
+            <li>Automatic receipts to thermal printers and the kitchen display (KDS)</li>
+            <li>PWA with offline mode for cash sales, 5 roles enforced on the server</li>
+          </ul>
+          <div class="stack"><span>Next.js 15</span><span>TypeScript</span><span>Prisma</span><span>PostgreSQL</span><span>PWA</span></div>
+          <div class="links">
+            <a class="btn primary" href="go.html?app=kasirku" target="_blank" rel="noopener">Live demo<svg><use href="#i-arrow"/></svg></a>
+            <a class="btn" href="https://github.com/muhammadfahrulrozi842-create/kasirku" target="_blank" rel="noopener"><svg><use href="#i-code"/></svg>Source code</a>
+          </div>
+        </div>
+      </article>
+
+      <article class="project reveal" id="p-stokku">
+        <div class="media">
+        <a class="shot" href="https://stokku-kjxx.onrender.com" target="_blank" rel="noopener" aria-label="Open demo: StokKu">
+          <div class="bar"><span>stokku-kjxx.onrender.com</span></div>
+          <div class="img"><img src="img/stokku-desktop.jpg" alt="Dashboard StokKu" loading="lazy"></div>
+        </a>
+        <div class="phone" aria-hidden="true" style="--sb:#feffff"><img src="img/stokku-hp.jpg" alt="" loading="lazy"></div>
+        </div>
+        <div>
+          <div class="meta"><span class="tag live">Live demo</span>Inventory</div>
+          <h3>StokKu</h3>
+          <p>Warehouse stock monitoring with six job roles and an approval flow for outgoing goods.</p>
+          <ul>
+            <li>Role-based permissions enforced in the backend</li>
+            <li>Batch-level stock (FEFO), stock taking, and approval flows</li>
+            <li>Low-stock and expiry alerts, Excel/CSV reports, audit log</li>
+          </ul>
+          <div class="stack"><span>React</span><span>Express</span><span>Prisma</span><span>SQLite</span><span>JWT</span></div>
+          <div class="links">
+            <a class="btn primary" href="https://stokku-kjxx.onrender.com" target="_blank" rel="noopener">Live demo<svg><use href="#i-arrow"/></svg></a>
+            <a class="btn" href="https://github.com/muhammadfahrulrozi842-create/stokku-monitoring-stok-gudang" target="_blank" rel="noopener"><svg><use href="#i-code"/></svg>Source code</a>
+          </div>
+        </div>
+      </article>
+
+      <article class="project reveal" id="p-duitku">
+        <div class="media">
+        <a class="shot" href="https://istu2174.github.io/duitku-web-treking-keuangan-pribadi/" target="_blank" rel="noopener" aria-label="Open demo: Duitku">
+          <div class="bar"><span>duitku · personal finance</span></div>
+          <div class="img"><img src="img/duitku-desktop.jpg" alt="Dashboard Duitku" loading="lazy" width="1600" height="1000"></div>
+        </a>
+        <div class="phone" aria-hidden="true" style="--sb:#fef9f3"><img src="img/duitku-hp.jpg" alt="" loading="lazy"></div>
+        </div>
+        <div>
+          <div class="meta"><span class="tag live">Live demo</span>Personal finance</div>
+          <h3>Duitku</h3>
+          <p>Personal finance tracker with monthly summaries and charts by category.</p>
+          <ul>
+            <li>Donut and bar charts for income and expenses</li>
+            <li>CRUD for transactions and categories with filters, search, and pagination</li>
+            <li>Excel backup/restore and an optional account (Supabase) for syncing</li>
+          </ul>
+          <div class="stack"><span>React</span><span>Tailwind</span><span>Recharts</span><span>ExcelJS</span><span>Supabase</span></div>
+          <div class="links">
+            <a class="btn primary" href="https://istu2174.github.io/duitku-web-treking-keuangan-pribadi/" target="_blank" rel="noopener">Live demo<svg><use href="#i-arrow"/></svg></a>
+            <a class="btn" href="https://github.com/muhammadfahrulrozi842-create/duitku-web-treking-keuangan-pribadi" target="_blank" rel="noopener"><svg><use href="#i-code"/></svg>Source code</a>
+          </div>
+        </div>
+      </article>
+
+      <article class="project reveal" id="p-sipanda">
+        <div class="media">
+        <a class="shot" href="https://github.com/muhammadfahrulrozi842-create/PinjamPakaiAset" target="_blank" rel="noopener" aria-label="SIPANDA source code">
+          <div class="bar"><span>sipanda · dispora kota palembang</span></div>
+          <div class="img"><img src="img/sipanda-desktop.jpg" alt="Dashboard SIPANDA" loading="lazy"></div>
+        </a>
+        <div class="phone" aria-hidden="true" style="--sb:#f4f4f4"><img src="img/sipanda-hp.jpg" alt="" loading="lazy"></div>
+        </div>
+        <div>
+          <div class="meta"><span class="tag src">Client project</span>Dispora Kota Palembang</div>
+          <h3>SIPANDA</h3>
+          <p>Asset lending system for Dispora Kota Palembang.</p>
+          <ul>
+            <li>KIB B asset lending with a Priority Scheduling queue</li>
+            <li>Asset condition assessment with a C4.5 Decision Tree</li>
+            <li>Three roles (admin, manager, borrower) and automatic return reminders</li>
+          </ul>
+          <div class="stack"><span>Laravel 12</span><span>PHP</span><span>MySQL</span><span>Python</span></div>
+          <div class="links">
+            <a class="btn primary" href="https://github.com/muhammadfahrulrozi842-create/PinjamPakaiAset" target="_blank" rel="noopener"><svg><use href="#i-code"/></svg>Source code</a>
+          </div>
+        </div>
+      </article>
+
+      <article class="project reveal" id="p-blokblas">
+        <div class="media">
+        <a class="shot" href="https://istu2174.github.io/blok-blas/" target="_blank" rel="noopener" aria-label="Play Blok Blas">
+          <div class="bar"><span>blok blas · puzzle game</span></div>
+          <div class="img"><img src="img/blokblas-desktop.jpg" alt="Blok Blas game" loading="lazy" width="1600" height="1000"></div>
+        </a>
+        <div class="phone" aria-hidden="true" style="--sb:#a6ddfc"><img src="img/blokblas-hp.jpg" alt="" loading="lazy"></div>
+        </div>
+        <div>
+          <div class="meta"><span class="tag live">Live demo</span>Game · PWA</div>
+          <h3>Blok Blas</h3>
+          <p>An 8×8 puzzle game you can install on your phone and play offline.</p>
+          <ul>
+            <li>Drag and drop with Pointer Events for mouse and touch screens</li>
+            <li>Combos, skills, accounts, and scores saved online</li>
+            <li>A single HTML file with no libraries</li>
+          </ul>
+          <div class="stack"><span>JavaScript</span><span>HTML/CSS</span><span>PWA</span><span>Supabase</span></div>
+          <div class="links">
+            <a class="btn primary" href="https://istu2174.github.io/blok-blas/" target="_blank" rel="noopener">Play now<svg><use href="#i-arrow"/></svg></a>
+            <a class="btn" href="https://github.com/muhammadfahrulrozi842-create/blok-blas" target="_blank" rel="noopener"><svg><use href="#i-code"/></svg>Source code</a>
+          </div>
+        </div>
+      </article>
+
+    </div>
+  </div>
+</section>
+
+<section id="fotografi">
+  <div class="wrap">
+    <div class="head reveal">
+      <div class="eyebrow">Photography · jik.moment</div>
+      <h2>Through the lens</h2>
+      <p>Freelance photographer, videographer, and drone pilot since 2023. Concerts, corporate events, pageants, and street photography around Palembang and South Sumatra.</p>
+    </div>
+    <div class="clients reveal">
+      <span>Mind Verse Project 2026</span><span>Pertamina Hulu Energi 2025</span><span>Yamaha Thamrin Maxiday 2025</span><span>Duta Bahasa Sumatera Selatan 2025</span>
+    </div>
+    <div class="gallery">
+      <a class="photo reveal" href="img/foto/konser-1.jpg" target="_blank" rel="noopener"><img src="img/foto/konser-1.jpg" alt="Singer performing under red stage lights at Mind Verse Project" loading="lazy"><figcaption>Mind Verse Project</figcaption></a>
+      <a class="photo reveal" href="img/foto/duta-bahasa-1.jpg" target="_blank" rel="noopener"><img src="img/foto/duta-bahasa-1.jpg" alt="Duta Bahasa finalist in traditional Palembang attire" loading="lazy"><figcaption>Duta Bahasa Sumsel</figcaption></a>
+      <a class="photo reveal" href="img/foto/pertamina-damkar.jpg" target="_blank" rel="noopener"><img src="img/foto/pertamina-damkar.jpg" alt="Firefighters spraying water during a Pertamina training drill" loading="lazy"><figcaption>Pertamina Hulu Energi</figcaption></a>
+      <a class="photo reveal" href="img/foto/konser-panggung.jpg" target="_blank" rel="noopener"><img src="img/foto/konser-panggung.jpg" alt="Concert stage with fireworks and smoke" loading="lazy"><figcaption>Mind Verse Project</figcaption></a>
+      <a class="photo reveal" href="img/foto/pagar-alam.jpg" target="_blank" rel="noopener"><img src="img/foto/pagar-alam.jpg" alt="Tea plantation and the Pagar Alam sign on a hillside" loading="lazy"><figcaption>Pagar Alam</figcaption></a>
+      <a class="photo reveal" href="img/foto/konser-solois.jpg" target="_blank" rel="noopener"><img src="img/foto/konser-solois.jpg" alt="Female singer on stage under blue spotlights" loading="lazy"><figcaption>Mind Verse Project</figcaption></a>
+      <a class="photo reveal" href="img/foto/pertamina-tim.jpg" target="_blank" rel="noopener"><img src="img/foto/pertamina-tim.jpg" alt="Four Pertamina event participants posing with lanyards" loading="lazy"><figcaption>Pertamina Hulu Energi</figcaption></a>
+      <a class="photo reveal" href="img/foto/yamaha.jpg" target="_blank" rel="noopener"><img src="img/foto/yamaha.jpg" alt="Yamaha Maxiday riders group photo" loading="lazy"><figcaption>Yamaha Thamrin Maxiday</figcaption></a>
+      <a class="photo reveal" href="img/foto/duta-bahasa-2.jpg" target="_blank" rel="noopener"><img src="img/foto/duta-bahasa-2.jpg" alt="Male Duta Bahasa finalist in traditional attire" loading="lazy"><figcaption>Duta Bahasa Sumsel</figcaption></a>
+      <a class="photo reveal" href="img/foto/konser-penonton.jpg" target="_blank" rel="noopener"><img src="img/foto/konser-penonton.jpg" alt="Concert crowd in front of the stage" loading="lazy"><figcaption>Mind Verse Project</figcaption></a>
+      <a class="photo reveal" href="img/foto/terminal-jukung.jpg" target="_blank" rel="noopener"><img src="img/foto/terminal-jukung.jpg" alt="Wooden boats at Terminal Jukung on the Musi River" loading="lazy"><figcaption>Terminal Jukung</figcaption></a>
+      <a class="photo reveal" href="img/foto/pertamina-latihan.jpg" target="_blank" rel="noopener"><img src="img/foto/pertamina-latihan.jpg" alt="Firefighters in breathing gear preparing for a drill" loading="lazy"><figcaption>Pertamina Hulu Energi</figcaption></a>
+      <a class="photo reveal" href="img/foto/museum-smb.jpg" target="_blank" rel="noopener"><img src="img/foto/museum-smb.jpg" alt="Museum Sultan Mahmud Badaruddin II building" loading="lazy"><figcaption>Museum SMB II</figcaption></a>
+      <a class="photo reveal" href="img/foto/konser-fans.jpg" target="_blank" rel="noopener"><img src="img/foto/konser-fans.jpg" alt="Fans posing together at a concert" loading="lazy"><figcaption>Mind Verse Project</figcaption></a>
+      <a class="photo reveal" href="img/foto/batik.jpg" target="_blank" rel="noopener"><img src="img/foto/batik.jpg" alt="Black and white close-up of hands making batik" loading="lazy"><figcaption>Street</figcaption></a>
+    </div>
+    <div class="more reveal"><a class="btn" href="https://www.instagram.com/jik.moment/" target="_blank" rel="noopener"><svg><use href="#i-ig"/></svg>More on Instagram @jik.moment</a></div>
+  </div>
+</section>
+
+<section class="alt" id="pengalaman">
+  <div class="wrap">
+    <div class="head reveal">
+      <div class="eyebrow">Experience &amp; Education</div>
+      <h2>Work and study history</h2>
+    </div>
+    <div class="timeline">
+      <div class="row reveal" style="--d:0.00s"><time>Jun – Oct 2025</time><div><h3>Stupen Program Participant</h3><div class="org">Dinas Pemuda dan Olahraga Kota Palembang</div><p>Worked on SIPANDA, the agency's asset lending system built with Laravel, with a Priority Scheduling queue and a C4.5 Decision Tree for assessing asset condition.</p></div></div>
+      <div class="row reveal" style="--d:0.08s"><time>Feb – May 2025</time><div><h3>IT Intern</h3><div class="org">Dinas Pariwisata Kota Palembang</div><p>Supported the office's IT needs during a three-month internship, which the agency rated "Good".</p></div></div>
+      <div class="row reveal" style="--d:0.16s"><time>2023 – present</time><div><h3>Freelance Photographer, Videographer &amp; Drone Pilot</h3><div class="org">jik.moment</div><p>Covers concerts, corporate events and training, pageants, and portraits in Palembang and South Sumatra. Certified by the Indonesian Drone Pilots Association (APDI).</p></div></div>
+      <div class="row reveal" style="--d:0.24s"><time>Feb – Apr 2019</time><div><h3>Administrative Assistant · Industrial Internship</h3><div class="org">Fakultas Ilmu Komputer, Universitas Sriwijaya</div><p>Helped with faculty administration during an industrial internship (Prakerin) from SMK Negeri 2 Palembang, rated "Good".</p></div></div>
+      <div class="row reveal" style="--d:0.32s"><time>2022 – 2026</time><div><h3>Bachelor of Informatics Engineering</h3><div class="org">Universitas Bina Darma</div><p>Bachelor of Computer Science (S.Kom).</p></div></div>
+    </div>
+  </div>
+</section>
+
+<section id="keahlian">
+  <div class="wrap">
+    <div class="head reveal">
+      <div class="eyebrow">Skills</div>
+      <h2>Tools I work with</h2>
+    </div>
+    <div class="skills">
+      <div class="skill reveal" style="--d:0.00s"><h3>Web Development</h3><ul>
+        <li>HTML, CSS, JavaScript</li>
+        <li>React · Vite · Tailwind</li>
+        <li>Node.js · Express</li>
+        <li>Next.js · TypeScript</li>
+        <li>PHP · Laravel</li>
+        <li>Python</li></ul></div>
+      <div class="skill reveal" style="--d:0.08s"><h3>Database, Tools &amp; Network</h3><ul>
+        <li>MySQL · PostgreSQL · SQLite</li>
+        <li>Prisma · Supabase</li>
+        <li>Git &amp; GitHub</li>
+        <li>Vercel · Render · Pages</li>
+        <li>Networking basics · Cisco</li>
+        <li>Microsoft Office</li></ul></div>
+      <div class="skill reveal" style="--d:0.16s"><h3>Photography &amp; Video</h3><ul>
+        <li>Event &amp; concert photography</li>
+        <li>Portrait photography</li>
+        <li>Street &amp; landscape photography</li>
+        <li>Videography</li>
+        <li>Drone piloting <em>APDI certified</em></li></ul></div>
+      <div class="skill reveal" style="--d:0.24s"><h3>Soft Skills &amp; Languages</h3><ul>
+        <li>Problem solving &amp; analytical thinking</li>
+        <li>Communication &amp; teamwork</li>
+        <li>Leadership</li>
+        <li>Time management</li>
+        <li>Indonesian <em>Native</em></li></ul></div>
+    </div>
+  </div>
+</section>
+
+<section class="alt" id="sertifikat">
+  <div class="wrap">
+    <div class="head reveal">
+      <div class="eyebrow">Certificates</div>
+      <h2>Training and certifications</h2>
+    </div>
+    <div class="certs">
+      <a class="cert reveal" style="--d:0.00s" href="img/cert/profesional-it.jpg" target="_blank" rel="noopener"><div class="thumb"><img src="img/cert/profesional-it.jpg" alt="Certificate: Professional Certificate in Information Technology" loading="lazy"></div><div class="txt"><b>Professional Certificate in Information Technology</b><span>CEP-CCIT, Faculty of Engineering, Universitas Indonesia</span><em>2-year professional programme</em></div></a>
+      <a class="cert reveal" style="--d:0.08s" href="img/cert/niit.jpg" target="_blank" rel="noopener"><div class="thumb"><img src="img/cert/niit.jpg" alt="Certificate: NIIT Advanced Certificate in IT" loading="lazy"></div><div class="txt"><b>Advanced Certificate in IT (Software Engineering)</b><span>NIIT FTUI Centre · Feb 2024</span><em>Outstanding</em></div></a>
+      <a class="cert reveal" style="--d:0.16s" href="img/cert/drone.jpg" target="_blank" rel="noopener"><div class="thumb"><img src="img/cert/drone.jpg" alt="Certificate: APDI Drone Pilot" loading="lazy"></div><div class="txt"><b>Drone Safety, Ethics &amp; Basic Maneuvers</b><span>Asosiasi Pilot Drone Indonesia · Jul 2025</span><em>DGCA UASTC-002</em></div></a>
+      <a class="cert reveal" style="--d:0.24s" href="img/cert/cisco-iot.jpg" target="_blank" rel="noopener"><div class="thumb"><img src="img/cert/cisco-iot.jpg" alt="Certificate: Cisco Networking Academy CCNA Internet of Things" loading="lazy"></div><div class="txt"><b>CCNA: Internet of Things</b><span>Cisco Networking Academy, Universitas Indonesia · Nov 2021</span></div></a>
+      <a class="cert reveal" style="--d:0.00s" href="img/cert/magang-dispar.jpg" target="_blank" rel="noopener"><div class="thumb"><img src="img/cert/magang-dispar.jpg" alt="Certificate: Internship at Dinas Pariwisata Kota Palembang" loading="lazy"></div><div class="txt"><b>IT Internship</b><span>Dinas Pariwisata Kota Palembang · 2025</span></div></a>
+      <a class="cert reveal" style="--d:0.08s" href="img/cert/ekraf.jpg" target="_blank" rel="noopener"><div class="thumb"><img src="img/cert/ekraf.jpg" alt="Certificate: Business Literacy for Creative Economy Actors" loading="lazy"></div><div class="txt"><b>Business Literacy for Creative Economy Actors</b><span>Kementerian Ekonomi Kreatif · Nov 2026</span></div></a>
+      <a class="cert reveal" style="--d:0.16s" href="img/cert/lkpm.jpg" target="_blank" rel="noopener"><div class="thumb"><img src="img/cert/lkpm.jpg" alt="Certificate: LKPM Universitas Bina Darma" loading="lazy"></div><div class="txt"><b>Student Leadership &amp; Professionalism Training (LKPM)</b><span>Universitas Bina Darma · Aug 2023</span></div></a>
+      <a class="cert reveal" style="--d:0.24s" href="img/cert/prakerin-unsri.jpg" target="_blank" rel="noopener"><div class="thumb"><img src="img/cert/prakerin-unsri.jpg" alt="Certificate: Industrial internship at Universitas Sriwijaya" loading="lazy"></div><div class="txt"><b>Industrial Internship (Prakerin)</b><span>Fasilkom Universitas Sriwijaya · 2019</span></div></a>
+      <a class="cert reveal" style="--d:0.00s" href="img/cert/fintech.jpg" target="_blank" rel="noopener"><div class="thumb"><img src="img/cert/fintech.jpg" alt="Certificate: Fintech Seminar" loading="lazy"></div><div class="txt"><b>Fintech Seminar</b><span>BEM KM Fasilkom Universitas Sriwijaya · Mar 2019</span></div></a>
+    </div>
+  </div>
+</section>
+
+<section id="kontak">
+  <div class="wrap">
+    <div class="contact reveal">
+      <div>
+        <div class="eyebrow">Contact</div>
+        <h2>Have a role or project in mind?</h2>
+        <p>I'm open to IT roles, internships, and photography or video projects. WhatsApp or email is the fastest way to reach me.</p>
+      </div>
+      <div class="channels">
+        <a href="https://wa.me/6281377844445" target="_blank" rel="noopener"><svg><use href="#i-wa"/></svg><div><small>WhatsApp</small>+62 813-7784-4445</div></a>
+        <a href="mailto:rozif2626@gmail.com"><svg><use href="#i-mail"/></svg><div><small>Email</small>rozif2626@gmail.com</div></a>
+        <a href="https://www.instagram.com/jik.moment/" target="_blank" rel="noopener"><svg><use href="#i-ig"/></svg><div><small>Instagram</small>@jik.moment</div></a>
+        <a href="https://github.com/muhammadfahrulrozi842-create" target="_blank" rel="noopener"><svg><use href="#i-gh"/></svg><div><small>GitHub</small>github.com/muhammadfahrulrozi842-create</div></a>
+      </div>
+    </div>
+  </div>
+</section>
+</main>
+
+<footer class="foot">
+  <div class="wrap"><span>© 2026 Muhammad Fahrul Rozi</span><a href="#tentang">Back to top ↑</a></div>
+</footer>
+
+<script>
+// header: garis bawah muncul setelah scroll
+const header = document.getElementById('top');
+const onScroll = () => header.classList.toggle('scrolled', scrollY > 8);
+onScroll(); addEventListener('scroll', onScroll, {passive: true});
+
+// menu HP
+const burger = document.getElementById('burger'), menu = document.getElementById('menu');
+const setMenu = open => {
+  menu.classList.toggle('open', open);
+  burger.setAttribute('aria-expanded', open);
+  burger.setAttribute('aria-label', open ? 'Close menu' : 'Open menu');
+};
+burger.addEventListener('click', () => setMenu(!menu.classList.contains('open')));
+menu.querySelectorAll('a').forEach(a => a.addEventListener('click', () => setMenu(false)));
+
+// muncul pelan tiap masuk layar (scroll naik/turun)
+const io = new IntersectionObserver(es => es.forEach(e => e.target.classList.toggle('in', e.isIntersecting)), {threshold: 0});
+document.querySelectorAll('.reveal').forEach(el => io.observe(el));
+
+// Server gratis Render tidur kalau sepi: bangunin di belakang layar begitu portofolio dibuka,
+// dan sekali lagi saat tombol demo diklik.
+const wake = u => fetch(u, {mode: 'no-cors', cache: 'no-store'}).catch(() => {});
+['https://crypto-risk-assessment.onrender.com/health', 'https://stokku-kjxx.onrender.com/', 'https://kasirku-3srv.onrender.com/icon.svg'].forEach(wake);
+document.querySelectorAll('[data-wake]').forEach(a => a.addEventListener('click', () => wake(a.dataset.wake)));
+
+// Ganti bahasa EN/ID: tukar teks node yang ada di kamus. Default Inggris, pilihan disimpan di browser.
+const ID = {
+"Informatics Engineering graduate (S.Kom) from Universitas Bina Darma, based in Palembang. I build web apps from the database to the interface, and I shoot events, concerts, and portraits as a freelance photographer, videographer, and certified drone pilot.": "Lulusan Teknik Informatika (S.Kom) Universitas Bina Darma, tinggal di Palembang. Saya membangun aplikasi web dari database sampai tampilan, dan memotret event, konser, serta potret sebagai fotografer, videografer, dan pilot drone bersertifikat.",
+"Open to IT roles, internships, and photography projects": "Terbuka untuk posisi IT, magang, dan proyek fotografi",
+"Web Developer & Photographer": "Web Developer & Fotografer",
+"View projects": "Lihat proyek",
+"See photos": "Lihat foto",
+"web projects": "proyek web",
+"certificates": "sertifikat",
+"shooting since": "mulai memotret",
+"Ampera Bridge · @jik.moment": "Jembatan Ampera · @jik.moment",
+"Projects": "Proyek",
+"Photography": "Fotografi",
+"Experience": "Pengalaman",
+"Skills": "Keahlian",
+"Certificates": "Sertifikat",
+"Contact me": "Hubungi saya",
+"Contact": "Kontak",
+"Things I've built": "Aplikasi yang sudah saya bangun",
+"Web apps for healthcare, retail, warehouses, personal finance, and government, six of them with a live demo you can try right now.": "Aplikasi web untuk kesehatan, ritel, gudang, keuangan pribadi, dan instansi pemerintah, enam di antaranya punya demo live yang bisa langsung dicoba.",
+"Risk assessment system for cryptocurrency wallet portfolios using Rule-Based Classification.": "Sistem penilaian risiko portofolio wallet cryptocurrency dengan Rule-Based Classification.",
+"Low, Medium, and High risk classification based on asset composition": "Klasifikasi risiko Low, Medium, dan High dari komposisi aset",
+"Connects Phantom (Solana) and MetaMask (Ethereum) wallets, plus BTC addresses": "Koneksi wallet Phantom (Solana), MetaMask (Ethereum), dan alamat BTC",
+"Real-time data from CoinGecko, Helius, Infura, and Blockstream": "Data real-time dari CoinGecko, Helius, Infura, dan Blockstream",
+"Web3 · Finance": "Web3 · Keuangan",
+"Healthcare · Realtime": "Kesehatan · Realtime",
+"Clinic booking and queueing, updated in real time for patients, receptionists, doctors, and admins.": "Booking dan antrean klinik yang diperbarui secara realtime untuk pasien, resepsionis, dokter, dan admin.",
+"Patients book from their phone, get a QR ticket, and track their place in line": "Pasien booking dari HP, dapat tiket QR, dan memantau posisi antrean",
+"Receptionists call the next number in one click, and the TV display announces it": "Resepsionis memanggil nomor dengan 1 klik, layar TV menyuarakan panggilan",
+"Wait-time and no-show reports, Excel export, access secured with Row Level Security": "Laporan waktu tunggu dan no-show, ekspor Excel, akses dijaga Row Level Security",
+"Point-of-sale app for cafes, restaurants, and minimarkets, with a kitchen display and cash shifts.": "Aplikasi kasir untuk kafe, restoran, dan minimarket, lengkap dengan layar dapur dan shift kas.",
+"Cash, QRIS, and Virtual Account payments, marked paid only through verified webhooks": "Pembayaran cash, QRIS, dan Virtual Account, lunas hanya lewat webhook terverifikasi",
+"Automatic receipts to thermal printers and the kitchen display (KDS)": "Struk otomatis ke printer thermal dan layar dapur (KDS)",
+"PWA with offline mode for cash sales, 5 roles enforced on the server": "PWA dengan mode offline untuk transaksi cash, 5 role dicek di server",
+"Warehouse stock monitoring with six job roles and an approval flow for outgoing goods.": "Monitoring stok gudang dengan enam jabatan dan alur persetujuan barang keluar.",
+"Role-based permissions enforced in the backend": "Hak akses per jabatan ditegakkan di backend",
+"Batch-level stock (FEFO), stock taking, and approval flows": "Stok per batch (FEFO), stock opname, dan alur persetujuan",
+"Low-stock and expiry alerts, Excel/CSV reports, audit log": "Peringatan stok menipis dan kedaluwarsa, laporan Excel/CSV, audit log",
+"Personal finance": "Keuangan pribadi",
+"Personal finance tracker with monthly summaries and charts by category.": "Pencatat keuangan pribadi dengan ringkasan bulanan dan grafik per kategori.",
+"Donut and bar charts for income and expenses": "Grafik donut dan bar untuk pemasukan dan pengeluaran",
+"CRUD for transactions and categories with filters, search, and pagination": "CRUD transaksi dan kategori dengan filter, pencarian, dan pagination",
+"Excel backup/restore and an optional account (Supabase) for syncing": "Backup/restore Excel dan akun opsional (Supabase) untuk sinkron",
+"Asset lending system for Dispora Kota Palembang.": "Sistem pinjam pakai aset untuk Dispora Kota Palembang.",
+"KIB B asset lending with a Priority Scheduling queue": "Peminjaman aset KIB B dengan antrean Priority Scheduling",
+"Asset condition assessment with a C4.5 Decision Tree": "Penilaian kondisi aset dengan Decision Tree C4.5",
+"Three roles (admin, manager, borrower) and automatic return reminders": "Tiga role (admin, pengelola, peminjam) dan pengingat pengembalian otomatis",
+"An 8×8 puzzle game you can install on your phone and play offline.": "Game puzzle 8×8 yang bisa di-install di HP dan dimainkan offline.",
+"Drag and drop with Pointer Events for mouse and touch screens": "Drag and drop dengan Pointer Events untuk mouse dan layar sentuh",
+"Combos, skills, accounts, and scores saved online": "Sistem kombo, skill, akun, dan skor tersimpan online",
+"A single HTML file with no libraries": "Satu file HTML tanpa library",
+"Live demo": "Coba demo",
+"Source code": "Kode sumber",
+"Play now": "Main sekarang",
+"Client project": "Proyek instansi",
+"Photography · jik.moment": "Fotografi · jik.moment",
+"Through the lens": "Lewat lensa",
+"Freelance photographer, videographer, and drone pilot since 2023. Concerts, corporate events, pageants, and street photography around Palembang and South Sumatra.": "Fotografer, videografer, dan pilot drone freelance sejak 2023. Konser, event perusahaan, pemilihan duta, dan street photography di Palembang dan Sumatera Selatan.",
+"More on Instagram @jik.moment": "Lebih banyak di Instagram @jik.moment",
+"Pagar Alam": "Pagar Alam",
+"Street": "Jalanan",
+"Experience & Education": "Pengalaman & Pendidikan",
+"Work and study history": "Riwayat kerja dan studi",
+"Jun – Oct 2025": "Jun – Okt 2025",
+"Feb – May 2025": "Feb – Mei 2025",
+"2023 – present": "2023 – sekarang",
+"Stupen Program Participant": "Peserta Program Stupen",
+"Worked on SIPANDA, the agency's asset lending system built with Laravel, with a Priority Scheduling queue and a C4.5 Decision Tree for assessing asset condition.": "Mengerjakan SIPANDA, sistem pinjam pakai aset instansi berbasis Laravel, dengan antrean Priority Scheduling dan Decision Tree C4.5 untuk penilaian kondisi aset.",
+"IT Intern": "Staf Magang IT",
+"Supported the office's IT needs during a three-month internship, which the agency rated \"Good\".": "Mendukung kebutuhan IT kantor selama magang tiga bulan, dinyatakan berhasil dengan predikat \"Baik\".",
+"Freelance Photographer, Videographer & Drone Pilot": "Fotografer, Videografer & Pilot Drone Freelance",
+"Covers concerts, corporate events and training, pageants, and portraits in Palembang and South Sumatra. Certified by the Indonesian Drone Pilots Association (APDI).": "Meliput konser, event dan pelatihan perusahaan, pemilihan duta, dan foto potret di Palembang dan Sumatera Selatan. Bersertifikat Asosiasi Pilot Drone Indonesia (APDI).",
+"Administrative Assistant · Industrial Internship": "Asisten Admin · Praktik Kerja Industri",
+"Helped with faculty administration during an industrial internship (Prakerin) from SMK Negeri 2 Palembang, rated \"Good\".": "Membantu administrasi fakultas selama Praktik Kerja Industri (Prakerin) dari SMK Negeri 2 Palembang, dengan predikat \"Baik\".",
+"Bachelor of Informatics Engineering": "S1 Teknik Informatika",
+"Bachelor of Computer Science (S.Kom).": "Sarjana Komputer (S.Kom).",
+"Tools I work with": "Teknologi dan keahlian",
+"Database, Tools & Network": "Database, Tools & Jaringan",
+"Networking basics · Cisco": "Dasar jaringan · Cisco",
+"Photography & Video": "Fotografi & Video",
+"Event & concert photography": "Foto event & konser",
+"Portrait photography": "Foto potret",
+"Street & landscape photography": "Foto jalanan & lanskap",
+"Drone piloting": "Pilot drone",
+"APDI certified": "Bersertifikat APDI",
+"Soft Skills & Languages": "Soft Skill & Bahasa",
+"Problem solving & analytical thinking": "Problem solving & analitis",
+"Communication & teamwork": "Komunikasi & kerja tim",
+"Leadership": "Kepemimpinan",
+"Time management": "Manajemen waktu",
+"Indonesian": "Bahasa Indonesia",
+"Native": "Bahasa ibu",
+"Training and certifications": "Pelatihan dan sertifikasi",
+"Professional Certificate in Information Technology": "Sertifikat Profesional Teknologi Informasi",
+"2-year professional programme": "Program profesional 2 tahun",
+"Outstanding": "Predikat Outstanding",
+"Drone Safety, Ethics & Basic Maneuvers": "Keselamatan, Etika & Manuver Dasar Drone",
+"IT Internship": "Magang IT",
+"Business Literacy for Creative Economy Actors": "Literasi Bisnis bagi Pelaku Ekonomi Kreatif",
+"Student Leadership & Professionalism Training (LKPM)": "Latihan Kepemimpinan & Profesionalisme Mahasiswa (LKPM)",
+"Universitas Bina Darma · Aug 2023": "Universitas Bina Darma · Agu 2023",
+"Industrial Internship (Prakerin)": "Praktik Kerja Industri (Prakerin)",
+"Fintech Seminar": "Seminar Fintech",
+"Have a role or project in mind?": "Ada posisi atau proyek yang cocok?",
+"I'm open to IT roles, internships, and photography or video projects. WhatsApp or email is the fastest way to reach me.": "Saya terbuka untuk posisi IT, magang, dan proyek foto atau video. WhatsApp atau email adalah cara tercepat menghubungi saya.",
+"Back to top ↑": "Kembali ke atas ↑",
+"Asosiasi Pilot Drone Indonesia · Jul 2025": "Asosiasi Pilot Drone Indonesia · Jul 2025",
+"Kementerian Ekonomi Kreatif · Nov 2026": "Kementerian Ekonomi Kreatif · Nov 2026",
+"BEM KM Fasilkom Universitas Sriwijaya · Mar 2019": "BEM KM Fasilkom Universitas Sriwijaya · Mar 2019",
+"Feb – Apr 2019": "Feb – Apr 2019"
+};
+const tnodes = [];
+(function walk(n){ for (const c of n.childNodes) { if (c.nodeType === 3) { const t = c.nodeValue.trim(); if (ID[t]) tnodes.push([c, c.nodeValue, c.nodeValue.replace(t, ID[t])]); } else if (c.nodeName !== 'SCRIPT') walk(c); } })(document.body);
+const setLang = l => {
+  document.documentElement.lang = l;
+  tnodes.forEach(([n, en, id]) => n.nodeValue = l === 'id' ? id : en);
+  try { localStorage.setItem('lang', l); } catch (e) {}
+};
+document.getElementById('lang').addEventListener('click', () => setLang(document.documentElement.lang === 'id' ? 'en' : 'id'));
+let saved = 'en'; try { saved = localStorage.getItem('lang') || 'en'; } catch (e) {}
+setLang(saved);
+</script>
+</body>
+</html>
