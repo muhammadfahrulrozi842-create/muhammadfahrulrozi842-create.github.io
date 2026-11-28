@@ -7,7 +7,7 @@
 <meta name="description" content="Portfolio of Muhammad Fahrul Rozi, a web developer and freelance photographer from Palembang. Web projects with live demos, photography work, experience, and certificates.">
 <meta property="og:title" content="Muhammad Fahrul Rozi — Web Developer &amp; Photographer">
 <meta property="og:description" content="Web developer &amp; fotografer · Teknik Informatika Universitas Bina Darma. Lihat proyek, demo live, dan karya foto.">
-<meta property="og:image" content="img/foto/ampera.jpg">
+<meta property="og:image" content="img/foto/profil.jpg">
 <meta name="theme-color" content="#ffffff">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -76,7 +76,7 @@ h1 span{display:block;color:var(--muted);font-weight:500;font-size:.48em;letter-
 .facts b{display:block;font-size:1.7rem;font-weight:600;color:var(--ink);line-height:1.1;font-variant-numeric:tabular-nums}
 .facts span{font-size:.88rem;color:var(--muted)}
 .portrait{position:relative;justify-self:end;width:100%;max-width:400px}
-.portrait img{width:100%;height:auto;aspect-ratio:4/5;object-fit:cover;object-position:center;border-radius:20px;background:var(--soft)}
+.portrait img{width:100%;height:auto;aspect-ratio:4/5;object-fit:cover;object-position:52% 30%;border-radius:20px;background:var(--soft)}
 .portrait figcaption{position:absolute;left:16px;bottom:16px;display:flex;align-items:center;gap:8px;padding:8px 12px;border-radius:10px;background:rgba(255,255,255,.95);font-size:.85rem;color:var(--ink);box-shadow:0 6px 20px -8px rgba(15,23,42,.3)}
 .portrait figcaption svg{width:16px;height:16px;fill:none;stroke:var(--accent);stroke-width:1.8}
 .tools{display:flex;flex-wrap:wrap;align-items:center;gap:10px 18px;margin-top:28px}
@@ -188,8 +188,9 @@ h1 span{display:block;color:var(--muted);font-weight:500;font-size:.48em;letter-
   .menu a.btn{margin:8px 0 0}
   .hero{padding:40px 0 64px}
   .hero .wrap{grid-template-columns:1fr}
-  .portrait{justify-self:stretch;max-width:none}
-  .portrait img{aspect-ratio:16/10}
+  .portrait{order:-1;justify-self:start;max-width:132px;overflow:hidden;border-radius:18px}
+  .portrait img{aspect-ratio:1;border-radius:0;object-position:53% 32%;transform:scale(2.4);transform-origin:54% 31%}
+  .portrait figcaption{display:none}
   h1{margin-top:18px}
   .row{grid-template-columns:1fr;gap:6px}
   .contact{grid-template-columns:1fr}
@@ -274,8 +275,8 @@ h1 span{display:block;color:var(--muted);font-weight:500;font-size:.48em;letter-
       </div>
     </div>
     <figure class="portrait reveal" style="--d:.12s">
-      <img src="img/foto/ampera.jpg" alt="Ampera Bridge, Palembang, photographed by jik.moment" width="400" height="500">
-      <figcaption><svg><use href="#i-cam"/></svg>Ampera Bridge · @jik.moment</figcaption>
+      <img src="img/foto/profil.jpg" alt="Photo of Muhammad Fahrul Rozi" width="400" height="500">
+      <figcaption><svg><use href="#i-pin"/></svg>Palembang, Indonesia</figcaption>
     </figure>
   </div>
 </section>
@@ -478,6 +479,7 @@ h1 span{display:block;color:var(--muted);font-weight:500;font-size:.48em;letter-
       <span>Mind Verse Project 2026</span><span>Pertamina Hulu Energi 2025</span><span>Yamaha Thamrin Maxiday 2025</span><span>Duta Bahasa Sumatera Selatan 2025</span>
     </div>
     <div class="gallery">
+      <a class="photo reveal" href="img/foto/ampera.jpg" target="_blank" rel="noopener"><img src="img/foto/ampera.jpg" alt="Ampera Bridge over the Musi River, Palembang" loading="lazy"><figcaption>Ampera Bridge</figcaption></a>
       <a class="photo reveal" href="img/foto/konser-1.jpg" target="_blank" rel="noopener"><img src="img/foto/konser-1.jpg" alt="Singer performing under red stage lights at Mind Verse Project" loading="lazy"><figcaption>Mind Verse Project</figcaption></a>
       <a class="photo reveal" href="img/foto/duta-bahasa-1.jpg" target="_blank" rel="noopener"><img src="img/foto/duta-bahasa-1.jpg" alt="Duta Bahasa finalist in traditional Palembang attire" loading="lazy"><figcaption>Duta Bahasa Sumsel</figcaption></a>
       <a class="photo reveal" href="img/foto/pertamina-damkar.jpg" target="_blank" rel="noopener"><img src="img/foto/pertamina-damkar.jpg" alt="Firefighters spraying water during a Pertamina training drill" loading="lazy"><figcaption>Pertamina Hulu Energi</figcaption></a>
@@ -630,7 +632,7 @@ const ID = {
 "web projects": "proyek web",
 "certificates": "sertifikat",
 "shooting since": "mulai memotret",
-"Ampera Bridge · @jik.moment": "Jembatan Ampera · @jik.moment",
+"Ampera Bridge": "Jembatan Ampera",
 "Projects": "Proyek",
 "Photography": "Fotografi",
 "Experience": "Pengalaman",
